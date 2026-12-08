@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Work | Jonathan's INFO 101 Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Jonathan's INFO 101 Portfolio</h1>
+      <p class="course-label">Art, music, and data</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">About Me</a>
+      <a href="my-work.html" aria-current="page">My Work</a>
+    </nav>
+
+    <main>
+      <h2>My Work</h2>
+      <p>Here are my projects from this semester, along with a new replacement music loop.</p>
+
+      <!-- A still image and live links are the fallback for the blocked art embed. -->
+      <section class="project">
+        <h2>Generative Art: Chain ghoul</h2>
+        <p class="caption">This sketch uses a grid of colorful circles that change size over time. I tried using noise for smooth movement, and the circles respond when the mouse moves over them or clicks the canvas.</p>
+        <img class="project-image art-preview" src="images/generative-art-preview.png" alt="A grid of pink, peach, and cream circles with small light centers on a dark purple background." width="400" height="400">
+        <p><a href="https://editor.p5js.org/jochha/full/vpX_lUJ9y" target="_blank" rel="noopener noreferrer">Open the art separately</a> | <a href="https://editor.p5js.org/jochha/sketches/vpX_lUJ9y" target="_blank" rel="noopener noreferrer">View the art code</a></p>
+        <p class="caption">The image is a still preview. Open the art separately to see its movement and try clicking it.</p>
+      </section>
+
+      <!-- The song's long link contains its code, so it can open without an account. -->
+      <section class="project">
+        <h2>Strudel Song: Simple Study Loop</h2>
+        <p class="caption">This loop combines a soft melody with a quiet drum pattern. One interesting part is how the notes change across cycles while the beat keeps repeating.</p>
+        <p class="note">This is a new replacement for my earlier song, made with AI assistance. Press play in the player to listen.</p>
+        <iframe class="embed" src="https://strudel.cc/#Ly8gU2ltcGxlIFN0dWR5IExvb3AKLy8gQSByZXBsYWNlbWVudCBjb21wb3NpdGlvbiBtYWRlIHdpdGggQUkgYXNzaXN0YW5jZS4Kc2V0Y3BtKDgwIC8gNCkKCnN0YWNrKAogIC8vIERydW1zOiB0aGUgfiBzeW1ib2xzIGxlYXZlIHF1aWV0IHNwYWNlcy4KICBzb3VuZCgiYmQgfiBbfiBzZF0gfiBiZCB%2BIHNkIH4iKQogICAgLmdhaW4oMC40KSwKCiAgLy8gSGktaGF0OiBhIHF1aWV0IHJlcGVhdGluZyByaHl0aG0uCiAgc291bmQoImhoKjgiKQogICAgLmdhaW4oMC4wOCksCgogIC8vIE1lbG9keTogPCA%2BIGNoYW5nZXMgdGhlIG5vdGVzIGFjcm9zcyBjeWNsZXMuCiAgbm90ZSgiPGU0IGc0IGI0IGc0PiA8YzQgZTQgZzQgZTQ%2BIDxnMyBiMyBkNCBiMz4gPGQ0IGZzNCBhNCBmczQ%2BIikKICAgIC5zb3VuZCgic2luZSIpCiAgICAuc2xvdygyKQogICAgLmdhaW4oMC4yNSkKICAgIC5yb29tKDAuMykKKQo%3D" title="Simple Study Loop in the Strudel music editor" allow="autoplay" loading="lazy"></iframe>
+        <p><a href="https://strudel.cc/#Ly8gU2ltcGxlIFN0dWR5IExvb3AKLy8gQSByZXBsYWNlbWVudCBjb21wb3NpdGlvbiBtYWRlIHdpdGggQUkgYXNzaXN0YW5jZS4Kc2V0Y3BtKDgwIC8gNCkKCnN0YWNrKAogIC8vIERydW1zOiB0aGUgfiBzeW1ib2xzIGxlYXZlIHF1aWV0IHNwYWNlcy4KICBzb3VuZCgiYmQgfiBbfiBzZF0gfiBiZCB%2BIHNkIH4iKQogICAgLmdhaW4oMC40KSwKCiAgLy8gSGktaGF0OiBhIHF1aWV0IHJlcGVhdGluZyByaHl0aG0uCiAgc291bmQoImhoKjgiKQogICAgLmdhaW4oMC4wOCksCgogIC8vIE1lbG9keTogPCA%2BIGNoYW5nZXMgdGhlIG5vdGVzIGFjcm9zcyBjeWNsZXMuCiAgbm90ZSgiPGU0IGc0IGI0IGc0PiA8YzQgZTQgZzQgZTQ%2BIDxnMyBiMyBkNCBiMz4gPGQ0IGZzNCBhNCBmczQ%2BIikKICAgIC5zb3VuZCgic2luZSIpCiAgICAuc2xvdygyKQogICAgLmdhaW4oMC4yNSkKICAgIC5yb29tKDAuMykKKQo%3D" target="_blank" rel="noopener noreferrer">Open the song separately</a> | <a href="strudel-song.txt">View the song code</a></p>
+      </section>
+
+      <section aria-labelledby="r-title">
+        <h2 id="r-title">R Data Visualizations: Dexter</h2>
+        <p>These three graphs explore ratings and episode descriptions for 96 episodes of <em>Dexter</em>.</p>
+
+        <!-- Each R image has a title, description, and alt text. -->
+        <article class="project">
+          <h3>Episode Ratings</h3>
+          <img class="project-image" src="images/01_episode_ratings.png" alt="Histogram of Dexter episode ratings. Most ratings fall between 7.5 and 8.5, with one unusually low rating around 5.6." width="2016" height="1440" loading="lazy">
+          <p class="caption">This histogram shows how the episode ratings are distributed. I used custom colors and labels, and noticed that most ratings were around 7.5 to 8.5.</p>
+        </article>
+
+        <article class="project">
+          <h3>Ratings Across the Series</h3>
+          <img class="project-image" src="images/02_ratings_over_time.png" alt="Line graph of ratings across 96 Dexter episodes. Most ratings are between about 7 and 9.5, before a sharp drop to about 5.6 at the end." width="2016" height="1440" loading="lazy">
+          <p class="caption">This line graph follows ratings in episode order. The sharp drop near the end stood out to me because it was much lower than most of the series.</p>
+        </article>
+
+        <article class="project">
+          <h3>Words in Episode Descriptions</h3>
+          <img class="project-image" src="images/03_summary_words.png" alt="Bar chart showing descriptions mentioning Dexter, Debra, Murder, and Killer. Dexter has the highest count, followed by Killer; Debra and Murder appear much less often." width="2016" height="1440" loading="lazy">
+          <p class="caption">This chart counts episode descriptions mentioning Dexter, Debra, Murder, and Killer. I found that searching for Debra can miss mentions of Deb, so word counts do not necessarily show how important a character is.</p>
+        </article>
+        <p>Data source: <a href="https://www.tvmaze.com/">TVmaze</a>, retrieved December 1, 2026. Data licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+      </section>
+
+      <section class="reflection">
+        <h2>Closing Reflection</h2>
+        <p>One connection I see between these projects is that code can turn patterns into something people can see or hear. The art uses changing shapes, the music uses repeating sounds, and the R graphs make patterns in episode data visible. My R project also showed me that the words I search for can change the results I get. I would like to keep exploring how code can make creative ideas and information easier to understand.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Jonathan's INFO 101 Portfolio</p>
+      <p><a href="https://github.com/jchhachhai03-lab/github.io-informatics">GitHub repository</a></p>
+    </footer>
+  </div>
+</body>
+</html>

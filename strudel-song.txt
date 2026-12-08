@@ -1,0 +1,20 @@
+// Simple Study Loop
+// A replacement composition made with AI assistance.
+setcpm(80 / 4)
+
+stack(
+  // Drums: the ~ symbols leave quiet spaces.
+  sound("bd ~ [~ sd] ~ bd ~ sd ~")
+    .gain(0.4),
+
+  // Hi-hat: a quiet repeating rhythm.
+  sound("hh*8")
+    .gain(0.08),
+
+  // Melody: < > changes the notes across cycles.
+  note("<e4 g4 b4 g4> <c4 e4 g4 e4> <g3 b3 d4 b3> <d4 fs4 a4 fs4>")
+    .sound("sine")
+    .slow(2)
+    .gain(0.25)
+    .room(0.3)
+)

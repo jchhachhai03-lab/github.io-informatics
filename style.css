@@ -1,0 +1,125 @@
+/* Basic page colors and spacing */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 24px;
+  background-color: #fefbd8;
+  color: #142823;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 28px;
+  background-color: #f1faee;
+  border-radius: 12px;
+}
+header {
+  padding: 20px;
+  text-align: center;
+  background-color: #80ced6;
+  border-radius: 8px;
+}
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+h2 {
+  color: #244835;
+  border-bottom: 3px solid #f18973;
+  padding-bottom: 5px;
+}
+h3 {
+  margin-top: 0;
+}
+.course-label {
+  margin: 8px 0 0;
+}
+
+/* Shared navigation and readable links */
+nav {
+  margin: 18px 0;
+  text-align: center;
+}
+a {
+  color: #254d56;
+  text-decoration: underline;
+}
+a:hover {
+  color: #713d2c;
+}
+a:focus-visible, summary:focus-visible {
+  outline: 3px solid #713d2c;
+  outline-offset: 3px;
+}
+nav a {
+  display: inline-block;
+  margin: 0 12px;
+  padding: 4px 0;
+  font-weight: bold;
+}
+nav a[aria-current="page"] {
+  border-bottom: 3px solid #f18973;
+}
+section, details {
+  margin-bottom: 24px;
+}
+.hobby-box, details, .reflection {
+  padding: 18px;
+  background-color: #d5f4e6;
+  border-radius: 8px;
+}
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Projects, images, and embedded art or music */
+.project {
+  margin-bottom: 28px;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid #b3d6ca;
+  border-radius: 8px;
+}
+.project-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 12px 0;
+}
+.embed {
+  display: block;
+  width: 100%;
+  height: 420px;
+  border: 1px solid #b3d6ca;
+}
+.art-preview {
+  max-width: 400px;
+  margin: 12px auto;
+}
+.caption {
+  color: #31493f;
+}
+.note {
+  padding: 12px;
+  background-color: #fff5e5;
+  border-left: 4px solid #f18973;
+}
+footer {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 0.94rem;
+}
+
+/* Smaller padding helps the pages fit on a phone. */
+@media (max-width: 600px) {
+  body { padding: 12px; }
+  .container { padding: 18px; }
+  header, .project { padding: 15px; }
+  h1 { font-size: 1.6rem; }
+}
